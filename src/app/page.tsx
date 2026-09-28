@@ -46,7 +46,7 @@ export default function Home() {
       description:
         'Roomify is an AI-powered interior visualization platform that lets users upload a photo of their room, select real furniture and decor products, and preview how they would look in their space before buying.',
       image: '/images/roomify.png',
-      demo: 'https://roomifyai1.vercel.app/',
+      demo: 'https://roomify-ai.com',
       github: '',
       skills: 'Next.js/TypeScript/React/Tailwind CSS/Firebase/AI',
       date: 'September 2026',
