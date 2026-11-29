@@ -42,6 +42,18 @@ export default function Home() {
 
   const projects = [
     {
+      title: 'Haven',
+      description:
+        'Haven is an end-to-end encrypted war room for the first 72 hours of a ransomware response. It gives commanders, counsel, forensics, and executives one live record (timeline, tasks, blast radius, and legal notification clocks) that still works when company email, chat, and identity are already compromised. Everything is sealed and signed in the browser before it is stored, so the server only ever holds ciphertext, and each client re-checks signatures and a hash chain itself. A separate pager calls responders on their personal phones without ever seeing incident content. Built with Next.js, Web Crypto, and SpacetimeDB for HackUTD 2026.',
+      image: '/images/haven.jpg',
+      demo: 'https://www.youtube.com/watch?v=2RkAbB0j9Tg&t=10s',
+      github: 'https://github.com/ParsaBazrpash/Haven',
+      skills: 'Next.js/Web Crypto/SpacetimeDB',
+      date: 'November 2026',
+      sortDate: '2026-11-01',
+      tags: ['Next.js', 'Web Crypto', 'SpacetimeDB'],
+    },
+    {
       title: 'Roomify',
       description:
         'Roomify is an AI-powered interior visualization platform that lets users upload a photo of their room, select real furniture and decor products, and preview how they would look in their space before buying.',
